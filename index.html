@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz das Casas - Harry Potter</title>
+  <style>
+    body { font-family: Georgia, serif; background: #1a1528; color: #f5e6c8; text-align: center; padding: 30px; }
+    .box { background: #2c2440; max-width: 400px; margin: auto; padding: 25px; border-radius: 12px; border: 2px solid #d4af37; }
+    img { width: 150px; height: 200px; object-fit: cover; border-radius: 8px; margin: 15px 0; }
+    .botoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+    button { padding: 12px; font-size: 16px; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
+    .Gryffindor { background: #740001; color: #eeba30; }
+    .Slytherin { background: #1a472a; color: #aaaaaa; }
+    .Ravenclaw { background: #0e1a40; color: #946b2d; }
+    .Hufflepuff { background: #ecb939; color: #000000; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>De qual casa é este personagem?</h1>
+    <p>Pontuação: <span id="pontos">0</span></p>
+    <div id="jogo">Carregando bruxos...</div>
+    <p id="feedback"></p>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
